@@ -1,0 +1,8 @@
+{
+  "appId": "com.pathforge.app",
+  "appName": "Pathforge",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https"
+  }
+}

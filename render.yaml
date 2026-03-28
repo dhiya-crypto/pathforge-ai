@@ -1,0 +1,27 @@
+services:
+  - type: web
+    name: pathforge-ai
+    runtime: node
+    plan: starter
+    region: oregon
+    buildCommand: npm ci && npm run build
+    startCommand: npm run start
+    healthCheckPath: /api/health
+    autoDeployTrigger: commit
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: HOST
+        value: 0.0.0.0
+      - key: PATHFORGE_STORE_PATH
+        value: /var/data/pathforge-store.json
+      - key: OPENAI_MODEL_FREE
+        value: gpt-5.4-mini
+      - key: OPENAI_MODEL_PREMIUM
+        value: gpt-5.4
+      - key: OPENAI_API_KEY
+        sync: false
+    disk:
+      name: pathforge-data
+      mountPath: /var/data
+      sizeGB: 1

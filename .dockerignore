@@ -1,0 +1,12 @@
+node_modules
+dist
+.env
+.git
+.DS_Store
+npm-debug.log*
+android
+play-store
+.gradle-local
+.local-tools
+assets
+server/data

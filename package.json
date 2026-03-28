@@ -1,0 +1,39 @@
+{
+  "name": "pathforge",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "concurrently \"vite\" \"node server/index.js\"",
+    "client": "vite",
+    "server": "node server/index.js",
+    "build": "vite build",
+    "start": "node server/index.js",
+    "launch": "npm run build && npm run start",
+    "preview": "vite preview",
+    "app:sync": "npm run build && npx cap sync",
+    "app:android": "npm run build && npx cap sync android && npx cap open android",
+    "app:ios": "npm run build && npx cap sync ios && npx cap open ios",
+    "app:android:debug": "npm run build && npx cap sync android && sh -c 'cd android && export JAVA_HOME=\"$PWD/../.local-tools/jdk/Contents/Home\" ANDROID_HOME=\"$PWD/../.local-tools/android-sdk\" ANDROID_SDK_ROOT=\"$PWD/../.local-tools/android-sdk\" GRADLE_USER_HOME=\"$PWD/../.gradle-local\" && ./gradlew assembleDebug'",
+    "app:android:release": "npm run build && npx cap sync android && sh -c 'cd android && export JAVA_HOME=\"$PWD/../.local-tools/jdk/Contents/Home\" ANDROID_HOME=\"$PWD/../.local-tools/android-sdk\" ANDROID_SDK_ROOT=\"$PWD/../.local-tools/android-sdk\" GRADLE_USER_HOME=\"$PWD/../.gradle-local\" && ./gradlew assembleRelease'",
+    "app:android:bundle": "npm run build && npx cap sync android && sh -c 'cd android && export JAVA_HOME=\"$PWD/../.local-tools/jdk/Contents/Home\" ANDROID_HOME=\"$PWD/../.local-tools/android-sdk\" ANDROID_SDK_ROOT=\"$PWD/../.local-tools/android-sdk\" GRADLE_USER_HOME=\"$PWD/../.gradle-local\" && ./gradlew bundleRelease'"
+  },
+  "dependencies": {
+    "@capacitor/core": "^7.4.2",
+    "cors": "^2.8.5",
+    "dotenv": "^16.6.1",
+    "express": "^4.21.2",
+    "framer-motion": "^12.23.12",
+    "openai": "^5.12.2",
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1"
+  },
+  "devDependencies": {
+    "@capacitor/android": "^7.4.2",
+    "@capacitor/cli": "^7.4.2",
+    "@capacitor/ios": "^7.4.2",
+    "@vitejs/plugin-react": "^5.0.0",
+    "concurrently": "^9.2.1",
+    "vite": "^7.1.3"
+  }
+}

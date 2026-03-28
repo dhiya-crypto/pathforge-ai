@@ -1,0 +1,12 @@
+node_modules
+dist
+.env
+.DS_Store
+npm-debug.log*
+.capacitor
+.local-tools
+.gradle-local
+android/keystore.properties
+android/keys
+server/data/pathforge-store.json
+server/data/last-zapier-payload.json

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="PathForge AI">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#65d8ff" />
+      <stop offset="100%" stop-color="#005dff" />
+    </linearGradient>
+    <linearGradient id="shine" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.95" />
+      <stop offset="100%" stop-color="#d8ecff" stop-opacity="0.9" />
+    </linearGradient>
+  </defs>
+  <rect width="256" height="256" rx="64" fill="#050816" />
+  <rect x="28" y="28" width="200" height="200" rx="50" fill="url(#bg)" opacity="0.14" />
+  <path d="M64 190V66h71c36 0 58 17 58 46 0 23-14 39-39 45l34 33h-41l-30-30H96v30H64Zm32-56h37c18 0 28-8 28-22 0-14-10-21-28-21H96v43Z" fill="url(#shine)" />
+  <path d="M135 66h57v24h-57z" fill="url(#shine)" opacity="0.92" />
+</svg>
